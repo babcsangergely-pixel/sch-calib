@@ -72,7 +72,7 @@ background=np.mean(rmc[:15])
 
 density=np.zeros(len(rmc)+1)
 pixel_length=0.11/1000  # pixel size in meters
-m= 0.021200478544405908
+m= -0.05377650937656369
 b=-background*m
 for i in reversed(range (len(rmc))):
     density[i-1]=density[i]+ (m * rmc[i] + b) * pixel_length
